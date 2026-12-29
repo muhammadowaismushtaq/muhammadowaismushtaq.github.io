@@ -595,6 +595,12 @@ main {
     color: var(--color-secondary);
 }
 
+/* Ionicons only picks a direction when it first draws an icon, so its own flipping is off
+   (flip-rtl="false") and the arrow follows the page direction here instead. */
+[dir="rtl"] .stats-card > ion-icon {
+    transform: scaleX(-1);
+}
+
 
 /*-----------------------------------*\
  * #ABOUT
